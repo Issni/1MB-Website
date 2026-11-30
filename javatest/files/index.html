@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outpost Grow</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist+Pixel&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <a class="logo" href="#top">Outpost Grow</a>
+        <div class="status">
+            <span>Project by Emily and Hisey</span>
+            <span class="grey">1MB Webpage</span>
+        </div>
+    </header>
+
+    <main id="track" tabindex="0">
+
+        <section id="top">
+            <figure>
+                <img src="images/F1_01.jpg" alt="A potted plant in a wooden watering device">
+                <figcaption>Final finished look</figcaption>
+            </figure>
+            <div class="card">
+                <h1>Outpost Grow</h1>
+                <p>Scroll sideways to explore.</p>
+                <div class="buttons">
+                    <a class="go" href="#what">Start &rsaquo;</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="what" class="solo">
+            <div class="card">
+                <h2>What it is</h2>
+                <p>A self regulated plant watering system, created for people who are out adventuring, reasearchers,
+                    or others living off the grid. Outpost Grow is designed to be easily learnt and easy to maintain,
+                    only using 9 watts.
+                </p>
+                <div class="buttons">
+                    <a class="go" href="#top">&lsaquo; Back</a>
+                    <a class="go" href="#who">Next &rsaquo;</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="who">
+            <figure>
+                <img src="images/F2_01.jpg" alt="A person working in a greenhouse">
+                <figcaption>Persona picture of a greenhouse gardner in a remote location</figcaption>
+            </figure>
+            <div class="card">
+                <h2>Who it's for</h2>
+                <p>For researchers, scientists, explorers who work remote and leaves for long periods of time. For people
+                    requires a low maintenance plant watering system. For people who want to grow plants but are not home
+                    often enough to water them.</p>
+                <div class="buttons">
+                    <a class="go" href="#what">&lsaquo; Back</a>
+                    <a class="go" href="#how">Next &rsaquo;</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="how">
+            <figure>
+                <img src="images/F3_01.jpg" alt="The watering device with its screen, dial and pause button">
+                <figcaption>Storyboard of the device</figcaption>
+            </figure>
+            <div class="card">
+                <h2>How it works</h2>
+                <p>To use Water Monitor, the user first chooses one of three watering presets based on the plant they are growing.
+                    Each preset sets a watering interval, which is the amount of time the device waits between watering cycles.
+                    The user presses a button to start the system and can use it to pause watering when needed. The selected preset
+                     and the button press are both inputs that the Arduino receives. While the system is running, the Arduino tracks
+                      how much time has passed and compares it with the interval for the selected preset. When the interval has
+                       elapsed, the Arduino sends a signal that uses a transistor to start watering briefly and then stop the water
+                        flow. For the user, the visible output is water being delivered to the soil around the plant.</p>
+                <div class="buttons">
+                    <a class="go" href="#who">&lsaquo; Back</a>
+                    <a class="go" href="#remix">Next &rsaquo;</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="remix" class="solo">
+            <div class="card">
+                <h2>The remix</h2>
+                <p>We combined two Arduino Starter Kit projects. From Project 09 &middot; Motorized Pinwheel, we learned how to use a transistor to control an externally powered motor and adapted this method to switch our water pump. From Project 08 &middot; Digital Hourglass, we borrowed the elapsed-time logic to trigger watering at intervals set by the selected plant preset.</p>
+                <div class="buttons">
+                    <a class="go" href="#how">&lsaquo; Back</a>
+                    <a class="go" href="#made">Next &rsaquo;</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="made">
+            <figure>
+                <img src="images/F4_01.jpg" alt="The water tank and tubing above the plant pot">
+                <figcaption>The creation process</figcaption>
+            </figure>
+            <div class="card">
+                <h2>How it was made</h2>
+                <p>The Water Monitor is built using an Arduino Uno, a transistor, a water pump, and a water tank. The Arduino controls the pump through the transistor, ensuring that water is delivered to the plants at the appropriate intervals.</p>
+                <div class="buttons">
+                    <a class="go" href="#remix">&lsaquo; Back</a>
+                    <a class="go" href="#credits">Next &rsaquo;</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="credits" class="solo">
+            <div class="card">
+                <h2>Credits</h2>
+                <p>Page by Emily. Device made with Hisey.</p>
+                <p>INTD-216, Emily Carr University, Fall 2026</p>
+                <p>Hand-coded in HTML, CSS and a little JavaScript.</p>
+                <div class="buttons">
+                    <a class="go" href="#made">&lsaquo; Back</a>
+                    <a class="go" href="https://github.com/">Source on Github &nearr;</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <nav>
+        <ul>
+            <li><a href="#what">What it is</a></li>
+            <li><a href="#who">Who it's for</a></li>
+            <li><a href="#how">How it works</a></li>
+            <li><a href="#remix">The remix</a></li>
+            <li><a href="#made">How it was made</a></li>
+        </ul>
+        <a href="https://github.com/">Source on Github</a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -74,13 +74,14 @@
             </figure>
             <div class="card">
                 <h2>How it works</h2>
-                <p>To use Water Monitor, the user first chooses one of three watering presets based on the plant they are growing.
-                    Each preset sets a watering interval, which is the amount of time the device waits between watering cycles.
-                    The user presses a button to start the system and can use it to pause watering when needed. The selected preset
+                <p>To use this machine, the user first chooses one of three watering presets based on the plant they are growing.
+                    Each preset sets a different watering interval, which is the amount of time the device waits between each watering cycle.
+                    The user presses a button to start or pause the system. The selected preset
                      and the button press are both inputs that the Arduino receives. While the system is running, the Arduino tracks
                       how much time has passed and compares it with the interval for the selected preset. When the interval has
                        elapsed, the Arduino sends a signal that uses a transistor to start watering briefly and then stop the water
-                        flow. For the user, the visible output is water being delivered to the soil around the plant.</p>
+                        flow. For the user, the visible output is water being delivered to the soil around the plant and a LCD confirmation 
+                        that the next cycle has started.</p>
                 <div class="buttons">
                     <a class="go" href="#who">&lsaquo; Back</a>
                     <a class="go" href="#remix">Next &rsaquo;</a>
@@ -91,7 +92,9 @@
         <section id="remix" class="solo">
             <div class="card">
                 <h2>The remix</h2>
-                <p>We combined two Arduino Starter Kit projects. From Project 09 &middot; Motorized Pinwheel, we learned how to use a transistor to control an externally powered motor and adapted this method to switch our water pump. From Project 08 &middot; Digital Hourglass, we borrowed the elapsed-time logic to trigger watering at intervals set by the selected plant preset.</p>
+                <p>We combined two Arduino Starter Kit projects the Motorized Pinwheel and the Digital Hourglass. From Project 09 &middot; Motorized Pinwheel, 
+                    we learned how to use a transistor to control an externally powered motor and adapted this method to switch our water pump. From Project 08 &middot; 
+                    Digital Hourglass, we borrowed the elapsed-time logic to trigger watering at intervals set by the selected plant preset.</p>
                 <div class="buttons">
                     <a class="go" href="#how">&lsaquo; Back</a>
                     <a class="go" href="#made">Next &rsaquo;</a>
@@ -106,7 +109,10 @@
             </figure>
             <div class="card">
                 <h2>How it was made</h2>
-                <p>The Water Monitor is built using an Arduino Uno, a transistor, a water pump, and a water tank. The Arduino controls the pump through the transistor, ensuring that water is delivered to the plants at the appropriate intervals.</p>
+                <p>The Water Monitor is built using an Arduino Uno, LCD Display, a solenoid valve, a water tank, and a bunch of wires to connect everything. 
+                    The Arduino controls the valve through a transistor, ensuring that water is delivered to the 
+                    plants at the appropriate intervals through the Arduino reading the code. The outer shell was mocked up with cardboard then lazer cut with 
+                    plywood and assembled together.</p>
                 <div class="buttons">
                     <a class="go" href="#remix">&lsaquo; Back</a>
                     <a class="go" href="#credits">Next &rsaquo;</a>
